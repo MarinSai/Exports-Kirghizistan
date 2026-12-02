@@ -5,8 +5,8 @@
 
   // FMI, Perspectives de l'économie mondiale, croissance du PIB réel (NGDP_RPCH), cumul 2022-2025, pays de plus d'un million d'habitants en 2025 (FMI, LP)
   const TOP = [['GUY', 274.8], ['KGZ', 47.2], ['VEN', 44.4], ['GEO', 41.1], ['RWA', 39.8], ['ARM', 38.3], ['TJK', 37.4], ['ETH', 34.6], ['IND', 33.4], ['COD', 33.0], ['NER', 32.8], ['VNM', 31.8], ['BEN', 31.4], ['UZB', 29.6], ['CIV', 28.0], ['PAN', 27.6], ['TGO', 27.6], ['ARE', 26.9], ['GIN', 26.8], ['MNG', 26.6]];
-  const REPERES = [['KAZ', 21.3, null], ['WLD', 14.9, null], ['RUS', 8.7, null], ['EU', 7.5, null]];
-  const REGION = ['GEO', 'ARM', 'TJK', 'UZB', 'KAZ'];
+  const REPERES = [['WLD', 14.9, null]];
+  const REGION = ['GEO', 'ARM', 'TJK', 'UZB', 'KAZ', 'MNG'];
   const MAX = 64;
 
   let w = 700, prog = 0, scene;
@@ -20,7 +20,7 @@
   $: bw = Math.max(120, w - x0 - (tel ? 44 : 150));
   $: sx = (v) => (Math.min(v, MAX) / MAX) * bw;
   $: hTop = TOP.length * lh;
-  $: yRep = hTop + 34;
+  $: yRep = hTop + 14;
   $: hTot = yRep + REPERES.length * lh + 4;
   const fmt = (v) => v.toFixed(1).replace('.', ',') + ' %';
   const couleur = (c) => (c === 'KGZ' ? '#dd203c' : REGION.includes(c) ? '#ef8c9b' : c === 'WLD' || c === 'RUS' || c === 'EU' ? '#6e6e73' : '#c9c9cd');
@@ -49,6 +49,10 @@
     <p class="chapo">{T.chapo}</p>
   </header>
 
+  <ul class="cle" aria-label="Clé de lecture">
+    <li><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><rect x="1" y="3" width="16" height="8" rx="1.5" fill="#ef8c9b"/></svg>{T.cle}</li>
+  </ul>
+
   <div class="scene" bind:this={scene} role="img" aria-label={T.aria}>
     <svg width={w} height={hTot}>
       {#each [0, 20, 40, 60] as g}
@@ -71,8 +75,7 @@
         </g>
       {/each}
 
-      <line class="filet" x1="0" x2={x0 + bw} y1={hTop + 10} y2={hTop + 10}/>
-      <text class="reperes" x={xDr} y={hTop + 27}>{T.reperes}</text>
+      <line class="filet" x1="0" x2={x0 + bw} y1={hTop + 7} y2={hTop + 7}/>
 
       {#each REPERES as [c, v, rang], i}
         {@const y = yRep + i * lh}
@@ -85,6 +88,7 @@
     </svg>
   </div>
 
+  <p class="note-bas">{T.note}</p>
   <p class="source">{T.source}</p>
 </main>
 
@@ -104,12 +108,16 @@
   .note{font-weight:400;fill:var(--gris)}
   .fort .nom{font-weight:600;fill:var(--rouge)}
   .fort .rang{fill:var(--rouge);font-weight:600}
-  .fort .val{fill:var(--rouge);font-family:var(--titre);font-weight:700;font-size:14px}
+  .fort .val{fill:var(--rouge)}
     .dedans{fill:#3b3b40}
   .note-b{font-weight:400;fill:#55555a}
   .coupure{stroke:#fff;stroke-width:3}
   .filet{stroke:var(--filet);stroke-width:1}
   .reperes{font-size:11.5px;fill:var(--gris);font-style:italic}
+  .cle{list-style:none;display:flex;gap:6px 18px;font-size:12.5px;line-height:1.3;color:#3b3b40}
+  .cle li{display:flex;align-items:center;gap:6px}
+  .cle svg{flex:none;display:block}
+  .note-bas{font-size:13px;line-height:1.45;color:var(--gris);margin-bottom:-4px}
   .source{font-size:12px;line-height:1.45;color:var(--gris);border-top:1px solid var(--filet);padding-top:10px}
   @media (max-width:600px){
     .bloc{gap:12px}
