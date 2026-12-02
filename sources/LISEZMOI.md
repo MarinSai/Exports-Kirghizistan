@@ -8,5 +8,5 @@ Graphique du Grand Continent (FR, ES, IT), Svelte 4 + Vite, fichier HTML unique.
 
 ## Second graphique : croissance cumulée 2021-2025 (dossier `croissance/`)
 
-- Données : FMI, Perspectives de l'économie mondiale, croissance du PIB réel (NGDP_RPCH), cumul 2022-2025, pays de plus d'un million d'habitants en 2025 (population FMI, LP) ; extraction du 2 décembre 2026.
+- Données : FMI, Perspectives de l'économie mondiale, croissance du PIB réel (NGDP_RPCH, édition d'octobre 2026, API SDMX IMF.RES:WEO, pleine précision), cumul 2022-2025, pays de plus d'un million d'habitants en 2025 (population FMI, LP) ; extraction du 2 décembre 2026.
 - Pages : `croissance/index.html` (FR), `croissance/es.html`, `croissance/it.html` ; sources dans `croissance/sources/`.

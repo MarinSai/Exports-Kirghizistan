@@ -3,8 +3,8 @@
   import { T } from './textes.js';
   import { DRAPEAUX } from './drapeaux.js';
 
-  // FMI, Perspectives de l'économie mondiale, croissance du PIB réel (NGDP_RPCH), cumul 2022-2025, pays de plus d'un million d'habitants en 2025 (FMI, LP)
-  const TOP = [['GUY', 274.8], ['KGZ', 47.2], ['VEN', 44.4], ['GEO', 41.1], ['RWA', 39.8], ['ARM', 38.3], ['TJK', 37.4], ['ETH', 34.6], ['IND', 33.4], ['COD', 33.0], ['NER', 32.8], ['VNM', 31.8], ['BEN', 31.4], ['UZB', 29.6], ['CIV', 28.0], ['PAN', 27.6], ['TGO', 27.6], ['ARE', 26.9], ['GIN', 26.8], ['MNG', 26.6]];
+  // FMI, Perspectives de l'économie mondiale d'octobre 2026 (API SDMX IMF.RES:WEO, publiée le 13/10/2026), croissance du PIB réel (NGDP_RPCH) en pleine précision, cumul 2022-2025, pays de plus d'un million d'habitants en 2025 (FMI, LP)
+  const TOP = [['GUY', 275.0], ['KGZ', 47.2], ['VEN', 44.4], ['GEO', 41.0], ['RWA', 39.8], ['ARM', 38.3], ['TJK', 37.4], ['ETH', 34.4], ['IND', 33.5], ['COD', 33.0], ['NER', 32.8], ['VNM', 31.7], ['BEN', 31.2], ['UZB', 29.6], ['CIV', 28.1], ['PAN', 27.6], ['TGO', 27.6], ['ARE', 26.9], ['GIN', 26.8], ['MNG', 26.7]];
   const REPERES = [['WLD', 14.9, null]];
   const REGION = ['GEO', 'ARM', 'TJK', 'UZB', 'KAZ', 'MNG'];
   const MAX = 64;

@@ -10,7 +10,7 @@ export const LANGUES = {
     notes: { GUY: 'pétrole', MAC: 'rebond après le Covid', VEN: 'rebond après l’effondrement' },
     pays: { CIV: 'Côte d’Ivoire', PAN: 'Panama', TGO: 'Togo', ARE: 'Émirats arabes unis', GIN: 'Guinée', MNG: 'Mongolie', GUY: 'Guyana', MAC: 'Macao', KGZ: 'Kirghizistan', VEN: 'Venezuela', GEO: 'Géorgie', RWA: 'Rwanda', ARM: 'Arménie', CPV: 'Cap-Vert', TJK: 'Tadjikistan', FJI: 'Fidji', ABW: 'Aruba', ETH: 'Éthiopie', IND: 'Inde', COD: 'RD Congo', NER: 'Niger', VNM: 'Viêt Nam', BEN: 'Bénin', MDV: 'Maldives', UZB: 'Ouzbékistan', LCA: 'Sainte-Lucie', KAZ: 'Kazakhstan', WLD: 'Monde', RUS: 'Russie', EU: 'Union' },
     source: 'Source : FMI · Graphique : Le Grand Continent',
-    aria: 'Graphique en barres classant les 20 pays de plus d’un million d’habitants dont le PIB en volume a le plus progressé entre 2021 et 2025. Le Guyana arrive en tête avec 274,8 %, devant le Kirghizistan (47,2 %). La Géorgie, l’Arménie, le Tadjikistan, l’Ouzbékistan et la Mongolie figurent aussi dans le classement. Pour comparaison, le PIB mondial progresse de 14,9 %.'
+    aria: 'Graphique en barres classant les 20 pays de plus d’un million d’habitants dont le PIB en volume a le plus progressé entre 2021 et 2025. Le Guyana arrive en tête avec 275,0 %, devant le Kirghizistan (47,2 %). La Géorgie, l’Arménie, le Tadjikistan, l’Ouzbékistan et la Mongolie figurent aussi dans le classement. Pour comparaison, le PIB mondial progresse de 14,9 %.'
   },
   es: {
     lang: 'es',
@@ -22,7 +22,7 @@ export const LANGUES = {
     notes: { GUY: 'petróleo', MAC: 'repunte tras el covid', VEN: 'repunte tras el colapso' },
     pays: { CIV: 'Costa de Marfil', PAN: 'Panamá', TGO: 'Togo', ARE: 'Emiratos Árabes Unidos', GIN: 'Guinea', MNG: 'Mongolia', GUY: 'Guyana', MAC: 'Macao', KGZ: 'Kirguistán', VEN: 'Venezuela', GEO: 'Georgia', RWA: 'Ruanda', ARM: 'Armenia', CPV: 'Cabo Verde', TJK: 'Tayikistán', FJI: 'Fiyi', ABW: 'Aruba', ETH: 'Etiopía', IND: 'India', COD: 'RD del Congo', NER: 'Níger', VNM: 'Vietnam', BEN: 'Benín', MDV: 'Maldivas', UZB: 'Uzbekistán', LCA: 'Santa Lucía', KAZ: 'Kazajistán', WLD: 'Mundo', RUS: 'Rusia', EU: 'Unión' },
     source: 'Fuente: FMI · Gráfico: El Grand Continent',
-    aria: 'Gráfico de barras que clasifica los 20 países de más de un millón de habitantes cuyo PIB en volumen más creció entre 2021 y 2025. Guyana encabeza la lista con un 274,8 %, por delante de Kirguistán (47,2 %). Georgia, Armenia, Tayikistán, Uzbekistán y Mongolia también figuran en la clasificación. A modo de comparación, el PIB mundial crece un 14,9 %.'
+    aria: 'Gráfico de barras que clasifica los 20 países de más de un millón de habitantes cuyo PIB en volumen más creció entre 2021 y 2025. Guyana encabeza la lista con un 275,0 %, por delante de Kirguistán (47,2 %). Georgia, Armenia, Tayikistán, Uzbekistán y Mongolia también figuran en la clasificación. A modo de comparación, el PIB mundial crece un 14,9 %.'
   },
   it: {
     lang: 'it',
@@ -34,7 +34,7 @@ export const LANGUES = {
     notes: { GUY: 'petrolio', MAC: 'ripresa dopo il Covid', VEN: 'ripresa dopo il crollo' },
     pays: { CIV: 'Costa d’Avorio', PAN: 'Panama', TGO: 'Togo', ARE: 'Emirati Arabi Uniti', GIN: 'Guinea', MNG: 'Mongolia', GUY: 'Guyana', MAC: 'Macao', KGZ: 'Kirghizistan', VEN: 'Venezuela', GEO: 'Georgia', RWA: 'Ruanda', ARM: 'Armenia', CPV: 'Capo Verde', TJK: 'Tagikistan', FJI: 'Figi', ABW: 'Aruba', ETH: 'Etiopia', IND: 'India', COD: 'RD del Congo', NER: 'Niger', VNM: 'Vietnam', BEN: 'Benin', MDV: 'Maldive', UZB: 'Uzbekistan', LCA: 'Santa Lucia', KAZ: 'Kazakistan', WLD: 'Mondo', RUS: 'Russia', EU: 'Unione' },
     source: 'Fonte: FMI · Grafico: Il Grand Continent',
-    aria: 'Grafico a barre che classifica i 20 paesi con più di un milione di abitanti il cui PIL in volume è cresciuto di più tra il 2021 e il 2025. In testa la Guyana con il 274,8 %, davanti al Kirghizistan (47,2 %). Nella classifica figurano anche Georgia, Armenia, Tagikistan, Uzbekistan e Mongolia. A titolo di confronto, il PIL mondiale cresce del 14,9 %.'
+    aria: 'Grafico a barre che classifica i 20 paesi con più di un milione di abitanti il cui PIL in volume è cresciuto di più tra il 2021 e il 2025. In testa la Guyana con il 275,0 %, davanti al Kirghizistan (47,2 %). Nella classifica figurano anche Georgia, Armenia, Tagikistan, Uzbekistan e Mongolia. A titolo di confronto, il PIL mondiale cresce del 14,9 %.'
   }
 };
 export const T = LANGUES[import.meta.env.VITE_LANGUE || 'fr'];
