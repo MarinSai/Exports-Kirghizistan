@@ -18,7 +18,7 @@ export const LANGUES = {
     chapo: 'Crecimiento acumulado del PIB en volumen entre 2021 y 2025, en %, los 20 primeros países de más de un millón de habitantes',
     cle: ['Kirguistán', 'Otros países de Asia Central y del Cáucaso', 'Otros países'],
     reperes: 'Referencias',
-    court: { ARE: 'Emiratos', COD: 'RD Congo' },
+    court: { ARE: 'Emiratos', COD: 'RD Congo', CIV: 'C. de Marfil' },
     notes: { GUY: 'petróleo', MAC: 'repunte tras el covid', VEN: 'repunte tras el colapso' },
     pays: { CIV: 'Costa de Marfil', PAN: 'Panamá', TGO: 'Togo', ARE: 'Emiratos Árabes Unidos', GIN: 'Guinea', MNG: 'Mongolia', GUY: 'Guyana', MAC: 'Macao', KGZ: 'Kirguistán', VEN: 'Venezuela', GEO: 'Georgia', RWA: 'Ruanda', ARM: 'Armenia', CPV: 'Cabo Verde', TJK: 'Tayikistán', FJI: 'Fiyi', ABW: 'Aruba', ETH: 'Etiopía', IND: 'India', COD: 'RD del Congo', NER: 'Níger', VNM: 'Vietnam', BEN: 'Benín', MDV: 'Maldivas', UZB: 'Uzbekistán', LCA: 'Santa Lucía', KAZ: 'Kazajistán', WLD: 'Mundo', RUS: 'Rusia', EU: 'Unión' },
     source: 'Fuente: FMI, Perspectivas de la economía mundial (datos de 2025 en parte estimados) · Gráfico: El Grand Continent',
