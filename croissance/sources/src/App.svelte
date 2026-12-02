@@ -2,8 +2,8 @@
   import { onMount } from 'svelte';
   import { T } from './textes.js';
 
-  // FMI, Perspectives de l'économie mondiale, croissance du PIB réel (NGDP_RPCH), cumul 2022-2025
-  const TOP = [['GUY', 274.8], ['MAC', 60.3], ['KGZ', 47.2], ['VEN', 44.4], ['GEO', 41.1], ['RWA', 39.8], ['ARM', 38.3], ['CPV', 38.0], ['TJK', 37.4], ['FJI', 37.2], ['ABW', 35.8], ['ETH', 34.6], ['IND', 33.4], ['COD', 33.0], ['NER', 32.8], ['VNM', 31.8], ['BEN', 31.4], ['MDV', 31.3], ['UZB', 29.6], ['LCA', 29.1]];
+  // FMI, Perspectives de l'économie mondiale, croissance du PIB réel (NGDP_RPCH), cumul 2022-2025, pays de plus d'un million d'habitants en 2025 (FMI, LP)
+  const TOP = [['GUY', 274.8], ['KGZ', 47.2], ['VEN', 44.4], ['GEO', 41.1], ['RWA', 39.8], ['ARM', 38.3], ['TJK', 37.4], ['ETH', 34.6], ['IND', 33.4], ['COD', 33.0], ['NER', 32.8], ['VNM', 31.8], ['BEN', 31.4], ['UZB', 29.6], ['CIV', 28.0], ['PAN', 27.6], ['TGO', 27.6], ['ARE', 26.9], ['GIN', 26.8], ['MNG', 26.6]];
   const REPERES = [['KAZ', 21.3, null], ['WLD', 14.9, null], ['RUS', 8.7, null], ['EU', 7.5, null]];
   const REGION = ['GEO', 'ARM', 'TJK', 'UZB', 'KAZ'];
   const MAX = 64;
@@ -63,7 +63,7 @@
         {@const fort = c === 'KGZ'}
         <g class:fort>
           <text class="rang" x={colRang - 8} y={y + lh / 2 + 4} text-anchor="end">{i + 1}</text>
-          <text class="nom" x={x0 - 8} y={y + lh / 2 + 4} text-anchor="end">{T.pays[c]}</text>
+          <text class="nom" x={x0 - 8} y={y + lh / 2 + 4} text-anchor="end">{tel && T.court[c] ? T.court[c] : T.pays[c]}</text>
           <rect x={x0} y={y + 5} width={Math.max(0, sx(v) * av(i))} height={lh - 10} fill={couleur(c)} rx="1.5"/>
           {#if v > MAX}
             <path class="coupure" d="M{x0 + bw - 22},{y + 2} l6,{lh - 4} M{x0 + bw - 15},{y + 2} l6,{lh - 4}"/>
