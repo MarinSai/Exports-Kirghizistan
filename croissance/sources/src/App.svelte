@@ -16,7 +16,7 @@
   $: DR = tel ? 14 : 16;
   $: xDr = colRang + 6;
   $: xNom = xDr + DR + 7;
-  $: x0 = xNom + (tel ? 92 : 124);
+  $: x0 = xNom + (tel ? 92 : 142);
   $: bw = Math.max(120, w - x0 - (tel ? 44 : 150));
   $: sx = (v) => (Math.min(v, MAX) / MAX) * bw;
   $: hTop = TOP.length * lh;
